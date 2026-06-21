@@ -25,32 +25,6 @@
 
 Наилучший результат показала модель EfficientNet-B0.
 
-## Структура проекта
-
-project/
-│
-├── app/
-│   ├── app.py
-│   └── class_names.py
-│
-├── models/
-│   └── efficientnet_b0_best.pth
-│
-├── results/
-│   ├── metrics.json
-│   └── history.json
-│
-├── figures/
-│   ├── accuracy_comparison.png
-│   ├── confusion_matrix.png
-│   └── model_size.png
-│
-├── src/
-│   └── models.py
-│
-├── requirements.txt
-└── README.md
-
 ## Запуск приложения
 
 streamlit run app/app.py
