@@ -56,7 +56,6 @@ st.set_page_config(
 )
 
 st.title("🚦 Распознавание дорожных знаков")
-
 st.write("Загрузите изображение дорожного знака для классификации.")
 
 uploaded_file = st.file_uploader(
@@ -70,7 +69,7 @@ if uploaded_file is not None:
     st.image(
         image,
         caption="Загруженное изображение",
-        use_container_width=True
+        width=320
     )
 
     model = load_model()
