@@ -1,0 +1,12 @@
+{
+    "model": "lenet5",
+    "accuracy": 0.9629453681710214,
+    "precision": 0.9641335576147503,
+    "recall": 0.9629453681710214,
+    "f1_score": 0.9629328998068183,
+    "best_val_accuracy": 0.9974496301963784,
+    "best_epoch": 48,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "training_time_sec": 3647.885785341263
+}

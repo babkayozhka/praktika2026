@@ -1,0 +1,12 @@
+{
+    "model": "custom_cnn",
+    "accuracy": 0.9870942201108472,
+    "precision": 0.9880567827036804,
+    "recall": 0.9870942201108472,
+    "f1_score": 0.987218323137619,
+    "best_val_accuracy": 0.9993624075490947,
+    "best_epoch": 47,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "training_time_sec": 4102.355435848236
+}

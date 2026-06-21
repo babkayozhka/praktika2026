@@ -1,0 +1,7 @@
+{
+    "dataset": "GTSRB",
+    "num_classes": 43,
+    "train_images": 39209,
+    "test_images": 12630,
+    "meta_images": 43
+}

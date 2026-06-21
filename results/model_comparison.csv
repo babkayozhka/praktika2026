@@ -1,0 +1,6 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1-score (%),Parameters,Training Time (min)
+CustomCNN,98.71,98.81,98.71,98.72,2202155,68.4
+LeNet5,96.29,96.41,96.29,96.29,341291,60.8
+ResNet18,98.74,98.78,98.74,98.73,11198571,77.6
+MobileNetV2,98.76,98.8,98.76,98.75,2278955,78.5
+EfficientNet-B0,98.84,98.88,98.84,98.84,4062631,86.4

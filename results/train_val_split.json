@@ -1,0 +1,7 @@
+{
+    "train_size": 31367,
+    "validation_size": 7842,
+    "test_size": 12630,
+    "random_state": 42,
+    "stratified": true
+}

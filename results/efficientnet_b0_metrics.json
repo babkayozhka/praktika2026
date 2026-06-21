@@ -1,0 +1,12 @@
+{
+    "model": "efficientnet_b0",
+    "accuracy": 0.9883610451306414,
+    "precision": 0.9887503467797818,
+    "recall": 0.9883610451306414,
+    "f1_score": 0.9883630398148066,
+    "best_val_accuracy": 0.9998724815098189,
+    "best_epoch": 36,
+    "epochs": 50,
+    "learning_rate": 0.001,
+    "training_time_sec": 5185.701176404953
+}
