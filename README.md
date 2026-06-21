@@ -1,5 +1,5 @@
 
-# Классификация дорожных знаков с использованием сверточных нейронных сетей
+# Распознавание дорожных знаков
 
 ## Описание проекта
 
@@ -28,31 +28,27 @@
 ## Структура проекта
 
 project/
-
+│
 ├── app/
-
 │   ├── app.py
-
 │   └── class_names.py
-
+│
 ├── models/
-
-│   └── *.pth
-
+│   └── efficientnet_b0_best.pth
+│
 ├── results/
-
-│   └── *.json
-
+│   ├── metrics.json
+│   └── history.json
+│
 ├── figures/
-
-│   └── *.png
-
+│   ├── accuracy_comparison.png
+│   ├── confusion_matrix.png
+│   └── model_size.png
+│
 ├── src/
-
 │   └── models.py
-
+│
 ├── requirements.txt
-
 └── README.md
 
 ## Запуск приложения
@@ -69,6 +65,3 @@ streamlit run app/app.py
 - NumPy
 - Matplotlib
 
-## Автор
-
-Учебный проект по классификации дорожных знаков.
